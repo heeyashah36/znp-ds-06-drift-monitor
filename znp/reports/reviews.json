@@ -1,0 +1,9 @@
+[
+ {
+  "alert_id": "v1:w05:feature_drift:amount",
+  "state": "acknowledged",
+  "reviewer": "Heeya",
+  "note": "Checked seeded amount shift",
+  "time": "2026-12-29 16:35:59"
+ }
+]
